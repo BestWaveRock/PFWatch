@@ -29,7 +29,7 @@ struct Pet: Identifiable, Decodable {
         if str.hasPrefix("http") {
             return URL(string: str)
         }
-        return URL(string: "https://rustfs.petfriendly.icu/jiaxu-technology" + str)
+        return URL(string: "https://rustfs.200034.xyz/jiaxu-technology" + str)
     }
 
     /// 录音 URL
